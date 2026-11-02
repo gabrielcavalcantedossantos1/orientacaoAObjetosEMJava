@@ -6,10 +6,10 @@ public class Carro {
 
     // métodos
     void acelerar() {
-        System.out.println("Estamos acelerando o carro!");
+        System.out.printf("Estamos acelerando o %s %s!%n", marca, modelo);
     }
 
     void exibirInfo() {
-        System.out.printf("Marca: %s, modelo: %s, ano: %d", marca, modelo, ano);
+        System.out.printf("Marca: %s, modelo: %s, ano: %d%n", marca, modelo, ano);
     }
 }
