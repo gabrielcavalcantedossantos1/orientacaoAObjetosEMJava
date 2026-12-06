@@ -1,13 +1,12 @@
 public class Main {
     // instanciar a classe
     public static void main(String[] args) {
-        Carro carro = new Carro();
-        carro.marca = "Ford";
-        carro.modelo = "Ka";
-        carro.ano = 2009;
-        carro.aumentarVelocidade(40);
-        carro.ligarMotor();
-        carro.aumentarVelocidade(50);
+        Pessoa Gabriel = new Pessoa();
+
+        Gabriel.setNome("Gabriel");
+        Gabriel.setIdade(18);
+        System.out.println(Gabriel.getNome());
+        System.out.println(Gabriel.getIdade());
     }
 
 }
